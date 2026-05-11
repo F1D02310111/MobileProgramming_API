@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+
+    android:layout_marginHorizontal="18dp"
+    android:layout_marginTop="12dp"
+
+    android:backgroundTint="#111827"
+
+    app:cardCornerRadius="28dp"
+    app:cardElevation="0dp"
+    app:strokeColor="#1E293B"
+    app:strokeWidth="1dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+
+        android:orientation="vertical"
+
+        android:padding="22dp">
+
+        <!-- Top Row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <!-- Avatar -->
+            <TextView
+                android:layout_width="54dp"
+                android:layout_height="54dp"
+
+                android:gravity="center"
+
+                android:text="P"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:textSize="22sp"
+
+                android:background="#2563EB"/>
+
+            <!-- Name & Gender -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+
+                android:layout_weight="1"
+
+                android:orientation="vertical"
+
+                android:layout_marginStart="16dp">
+
+                <TextView
+                    android:id="@+id/tvNama"
+
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+
+                    android:textColor="#FFFFFF"
+
+                    android:textStyle="bold"
+
+                    android:textSize="20sp"/>
+
+                <TextView
+                    android:id="@+id/tvJenisKelamin"
+
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+
+                    android:textColor="#60A5FA"
+
+                    android:textStyle="bold"
+
+                    android:textSize="13sp"
+
+                    android:layout_marginTop="4dp"/>
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- Divider -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+
+            android:layout_marginTop="18dp"
+            android:layout_marginBottom="18dp"
+
+            android:background="#1E293B"/>
+
+        <!-- Information -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+
+                android:text="Tanggal Lahir"
+                android:textColor="#64748B"
+                android:textStyle="bold"
+                android:textSize="12sp"/>
+
+            <TextView
+                android:id="@+id/tvTanggalLahir"
+
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+
+                android:textColor="#E2E8F0"
+                android:textSize="15sp"
+
+                android:layout_marginTop="4dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+
+                android:text="Alamat"
+                android:textColor="#64748B"
+                android:textStyle="bold"
+                android:textSize="12sp"
+
+                android:layout_marginTop="16dp"/>
+
+            <TextView
+                android:id="@+id/tvAlamat"
+
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+
+                android:textColor="#E2E8F0"
+                android:textSize="15sp"
+
+                android:layout_marginTop="4dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+
+                android:text="Nomor Telepon"
+                android:textColor="#64748B"
+                android:textStyle="bold"
+                android:textSize="12sp"
+
+                android:layout_marginTop="16dp"/>
+
+            <TextView
+                android:id="@+id/tvTelepon"
+
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+
+                android:textColor="#E2E8F0"
+                android:textSize="15sp"
+
+                android:layout_marginTop="4dp"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>
